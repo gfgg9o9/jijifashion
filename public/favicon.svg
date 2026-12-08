@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" fill="none">
+  <rect width="240" height="230" rx="40" fill="#0A0A0A"/>
+  <!-- 1. Top Wing & Upper Loop -->
+  <path
+    d="M22 22H148C194 22 226 54 226 93C226 132 194 163 148 163H116L138 131H148C172 131 188 114 188 93C188 72 172 54 148 54H78L22 22Z"
+    fill="#ffffff"
+  />
+  <!-- 2. Lower Left Vertical Stem -->
+  <path
+    d="M40 102L78 140V218H40V102Z"
+    fill="#ffffff"
+  />
+  <!-- 3. Right Diagonal Leg -->
+  <path
+    d="M102 131L168 218H224L152 131H102Z"
+    fill="#ffffff"
+  />
+</svg>

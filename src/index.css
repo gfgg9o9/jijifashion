@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+    --font-display: 'Cormorant Garamond', 'Plus Jakarta Sans', serif;
+    --font-arabic: 'Cairo', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --color-canvas: #FAF9F6;
+    --color-dark: #121212;
+    --color-accent: #9E824C;
+    --color-accent-hover: #866D3D;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF9F6;
+    color: #121212;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  [dir="rtl"], [lang="ar"] {
+    font-family: var(--font-arabic);
+  }
+
+  [dir="rtl"] .font-display,
+  [lang="ar"] .font-display {
+    font-family: 'Cairo', var(--font-arabic);
+    letter-spacing: 0;
+  }
+
+  [dir="rtl"] .font-serif,
+  [lang="ar"] .font-serif {
+    font-family: 'Tajawal', var(--font-arabic);
+  }
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', 'Plus Jakarta Sans', serif;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CEBF;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #121212;
+}
+
+/* Classic Luxury Card Styles */
+.raqi-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(18, 18, 18, 0.08);
+}
+
+.raqi-card-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.raqi-card-hover:hover {
+  border-color: rgba(18, 18, 18, 0.25);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px rgba(18, 18, 18, 0.08);
+}
+
+/* Clean hairline callout with subtle surface contrast, no thick left border */
+.raqi-callout {
+  background-color: #F5F2ED;
+  border: 1px solid rgba(18, 18, 18, 0.1);
+}
